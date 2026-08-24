@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>24CE088 Set A Report</title><style>body{font-family:Arial,sans-serif;color:#18221f;margin:42px}h1{color:#e4572e}h2{border-bottom:1px solid #ccc;padding-bottom:8px;margin-top:32px}.meta{line-height:1.7}.evidence{width:100%;border:1px solid #ccc;margin-top:10px}code{background:#eee;padding:2px 5px}</style></head><body>
+<h1>QuickBite Food Ordering System</h1>
+<div class="meta"><strong>Student Roll No:</strong> 24CE088<br><strong>Set:</strong> A<br><strong>Course:</strong> ITUE301 Advanced Web Development Frameworks<br><strong>Technology:</strong> React, Express.js, MongoDB, Mongoose</div>
+<h2>Implementation Summary</h2><p>QuickBite implements customer authentication, restaurant browsing, client-side search, protected ordering, restaurant cards, lazy-loaded admin routing, Express REST APIs, request logging, Bearer authentication, global error handling, and Mongoose validation.</p>
+<h2>Evidence 1: Restaurants Page</h2><p>Restaurant records are loaded from <code>GET /api/v1/restaurants</code>. The page displays live MongoDB data including restaurant name, cuisine, rating, and open/closed status.</p><img class="evidence" src="restaurants-live.png">
+<h2>Evidence 2: Order Creation</h2><p>The protected order form submits to <code>POST /api/v1/orders</code>. The tested request returned HTTP 201 and created order <code>6a8bf9283800acd44253ff3c</code> with status <code>pending</code>.</p><img class="evidence" src="order-confirmation.png">
+<h2>Evidence 3: MongoDB Compass Persistence</h2><p>The saved order documents are visible in MongoDB Compass under the <code>quickbite.Order</code> collection. The documents contain the customer reference, restaurant reference, items, total amount, delivery address, and pending status.</p><img class="evidence" src="Screenshot 2026-08-24 133322.png">
+<h2>Run Instructions</h2><p>Backend: <code>cd backend; npm start</code><br>Frontend: <code>cd frontend; npm run dev</code><br>MongoDB: configure <code>backend/.env</code> using <code>MONGO_URI</code>, <code>PORT</code>, and <code>JWT_SECRET</code>.</p>
+</body></html>

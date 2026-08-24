@@ -1,0 +1,1 @@
+export default function AdminPanel() { return <main className="page"><p className="eyebrow">OVERSIGHT</p><h1>Admin Panel</h1><p className="intro">Platform overview is ready for restaurant and order management.</p><div className="admin-stats"><strong>QuickBite</strong><span>Manage restaurants, customers, and incoming orders from one place.</span></div></main>; }
